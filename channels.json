@@ -3201,5 +3201,19 @@
   "all": true,
   "auto": true,
   "added": "2026-11-29"
+ },
+ {
+  "id": "UCnoDSvH2239SmgcBrdNeFrg",
+  "name": "野球王",
+  "genre": "fan",
+  "tags": [
+   "応援",
+   "ドラフト・二軍"
+  ],
+  "team": "中日",
+  "streamer": false,
+  "all": false,
+  "auto": true,
+  "added": "2026-12-12"
  }
 ]
