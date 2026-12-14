@@ -3145,20 +3145,6 @@
   "added": "2026-11-16"
  },
  {
-  "id": "UC4sX0Ym-UZgNbLry29k-P_A",
-  "name": "スポーツタイム JP 🇯🇵",
-  "genre": "fan",
-  "tags": [
-   "ニュース・考察",
-   "応援"
-  ],
-  "team": "阪神",
-  "streamer": false,
-  "all": false,
-  "auto": true,
-  "added": "2026-11-17"
- },
- {
   "id": "UCp65aAtJzAqDq_QbTkn33Ow",
   "name": "つばさ実況",
   "genre": "game",
