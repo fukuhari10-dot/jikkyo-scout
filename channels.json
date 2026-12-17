@@ -2663,21 +2663,6 @@
   "added": "2026-09-28"
  },
  {
-  "id": "UC3DEDKfGNn5-RFj3PePc45Q",
-  "name": "三遊亭究斗の整うチャンネル",
-  "genre": "fan",
-  "tags": [
-   "応援",
-   "試合振り返り",
-   "ニュース・考察"
-  ],
-  "team": "阪神",
-  "streamer": true,
-  "all": false,
-  "auto": true,
-  "added": "2026-09-28"
- },
- {
   "id": "UCz8N1bDZv0zwpEwPvHM37vA",
   "name": "阪神タイガース　トラジ",
   "genre": "fan",
