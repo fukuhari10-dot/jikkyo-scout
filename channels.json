@@ -1143,15 +1143,6 @@
   "all": false
  },
  {
-  "id": "UCkfIQc2a8iw0gXZLrxEX3XQ",
-  "name": "星野伸之のスローカーブチャンネル",
-  "genre": "fan",
-  "tags": [],
-  "team": "",
-  "streamer": false,
-  "all": false
- },
- {
   "id": "UC2COJ64dKtrAgqhmztyLEWA",
   "name": "嵐一平[嵐の如く]",
   "genre": "fan",
@@ -3125,20 +3116,6 @@
   "all": true,
   "auto": true,
   "added": "2026-11-29"
- },
- {
-  "id": "UCnoDSvH2239SmgcBrdNeFrg",
-  "name": "野球王",
-  "genre": "fan",
-  "tags": [
-   "応援",
-   "ドラフト・二軍"
-  ],
-  "team": "中日",
-  "streamer": false,
-  "all": false,
-  "auto": true,
-  "added": "2026-12-12"
  },
  {
   "id": "UCEsgp6sMKoTzr7_zc7YC2ug",
