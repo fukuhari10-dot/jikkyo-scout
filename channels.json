@@ -3151,5 +3151,31 @@
   "all": true,
   "auto": true,
   "added": "2026-12-23"
+ },
+ {
+  "id": "UClYK5QNddLBI4b3Zr4y2m_w",
+  "name": "野球の強打者",
+  "genre": "fan",
+  "tags": [
+   "応援"
+  ],
+  "team": "中日",
+  "streamer": false,
+  "all": false,
+  "auto": true,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "UC66cpSTL4NA63sRbxVWuMVw",
+  "name": "Japan Tv",
+  "genre": "fan",
+  "tags": [
+   "ニュース・考察"
+  ],
+  "team": "",
+  "streamer": false,
+  "all": false,
+  "auto": true,
+  "added": "2026-12-25"
  }
 ]
