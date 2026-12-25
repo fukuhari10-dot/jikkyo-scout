@@ -3164,5 +3164,19 @@
   "all": false,
   "auto": true,
   "added": "2026-12-25"
+ },
+ {
+  "id": "UCMUjtvdkoXh8h0QwhuZ0DTw",
+  "name": "Japanzone",
+  "genre": "fan",
+  "tags": [
+   "応援",
+   "ニュース・考察"
+  ],
+  "team": "",
+  "streamer": false,
+  "all": false,
+  "auto": true,
+  "added": "2026-12-26"
  }
 ]
