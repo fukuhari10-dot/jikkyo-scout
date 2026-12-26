@@ -3178,5 +3178,27 @@
   "all": false,
   "auto": true,
   "added": "2026-12-26"
+ },
+ {
+  "id": "UCyrHvsLczKZ9whm6hIVkJXQ",
+  "name": "グレープゲーム部チャンネル",
+  "genre": "game",
+  "tags": [],
+  "team": "",
+  "streamer": false,
+  "all": true,
+  "auto": true,
+  "added": "2026-12-27"
+ },
+ {
+  "id": "UCte2p5bnju_V2AeKHjrrGgg",
+  "name": "まなてぃのゲームライフ Manaty's Gaming Life",
+  "genre": "fan",
+  "tags": [],
+  "team": "",
+  "streamer": false,
+  "all": false,
+  "auto": true,
+  "added": "2026-12-27"
  }
 ]
