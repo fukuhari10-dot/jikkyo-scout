@@ -873,15 +873,6 @@
   "all": false
  },
  {
-  "id": "UCFCtAX45lgHcf4s0vAgAxww",
-  "name": "Satozaki Channel",
-  "genre": "fan",
-  "tags": [],
-  "team": "",
-  "streamer": false,
-  "all": false
- },
- {
   "id": "UCSDobaWqvIttZUa1xXi4sRQ",
   "name": "ハムショーのスポーツ実況ch",
   "genre": "fan",
@@ -1739,15 +1730,6 @@
  {
   "id": "UCCob2a-3CGn8NszMhP_ZHTQ",
   "name": "たけち",
-  "genre": "fan",
-  "tags": [],
-  "team": "",
-  "streamer": false,
-  "all": false
- },
- {
-  "id": "UCt1OuzFnUq7-mGG6FhLe-Ww",
-  "name": "野球オタクの緊急会議",
   "genre": "fan",
   "tags": [],
   "team": "",
@@ -3100,17 +3082,6 @@
   "added": "2026-11-29"
  },
  {
-  "id": "UCEsgp6sMKoTzr7_zc7YC2ug",
-  "name": "Ray_sha",
-  "genre": "game",
-  "tags": [],
-  "team": "",
-  "streamer": false,
-  "all": false,
-  "auto": true,
-  "added": "2026-12-15"
- },
- {
   "id": "UC1dyiZWRiMWT_swwlJWFTeg",
   "name": "るたぬー【登録者1000人チャレンジ中】",
   "genre": "game",
@@ -3120,17 +3091,6 @@
   "all": true,
   "auto": true,
   "added": "2026-12-16"
- },
- {
-  "id": "UCpQce8kIeyn3c0nzZEUeQYg",
-  "name": "うきとうや",
-  "genre": "game",
-  "tags": [],
-  "team": "",
-  "streamer": false,
-  "all": false,
-  "auto": true,
-  "added": "2026-12-19"
  },
  {
   "id": "UCFg0nd0JcOFSpqWl5wLuf5Q",
