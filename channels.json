@@ -1917,15 +1917,6 @@
   "all": false
  },
  {
-  "id": "UCgr5CkgytiVfdnk4C0M42nQ",
-  "name": "高木 豊 Takagi Yutaka",
-  "genre": "fan",
-  "tags": [],
-  "team": "",
-  "streamer": false,
-  "all": false
- },
- {
   "id": "UC64uGOYi7v1ClET3GJVlYyA",
   "name": "谷繁ベースボールチャンネル",
   "genre": "fan",
@@ -3110,17 +3101,6 @@
   "team": "",
   "streamer": false,
   "all": true,
-  "auto": true,
-  "added": "2026-12-27"
- },
- {
-  "id": "UCte2p5bnju_V2AeKHjrrGgg",
-  "name": "まなてぃのゲームライフ Manaty's Gaming Life",
-  "genre": "fan",
-  "tags": [],
-  "team": "",
-  "streamer": false,
-  "all": false,
   "auto": true,
   "added": "2026-12-27"
  },
